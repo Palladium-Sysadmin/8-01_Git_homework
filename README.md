@@ -24,3 +24,7 @@ markdown
 ## Задание 2
 
 [Коммит с .gitignore](https://github.com/Palladium-Sysadmin/8-01_Git_homework/commit/73d8d49)
+
+## Задание 3
+
+[Граф коммитов](https://github.com/Palladium-Sysadmin/8-01_Git_homework/network)
