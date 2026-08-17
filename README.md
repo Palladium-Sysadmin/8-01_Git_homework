@@ -20,3 +20,7 @@ markdown
 ## Ссылка на коммит
 
 [Первый коммит](https://github.com/Palladium-Sysadmin/8-01_Git_homework/commit/50b0ab1)
+
+## Задание 2
+
+[Коммит с .gitignore](https://github.com/Palladium-Sysadmin/8-01_Git_homework/commit/73d8d49)
