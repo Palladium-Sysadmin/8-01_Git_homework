@@ -16,3 +16,7 @@ markdown
 3. Настроен Git
 4. README.md отредактирован
 5. Сделан коммит и push
+
+## Ссылка на коммит
+
+[Первый коммит](https://github.com/Palladium-Sysadmin/8-01_Git_homework/commit/50b0ab1)
